@@ -1,0 +1,317 @@
+{
+  "C1_2022_registered": {
+    "original_file": "data/C1_2022_registered.ply",
+    "simplified_file": "visualization/models/C1_2022_registered_simplified.ply",
+    "stats": {
+      "original_vertices": 1854132,
+      "original_triangles": 3702364,
+      "simplified_vertices": 11736,
+      "simplified_triangles": 19999,
+      "reduction_vertices": "99.4%",
+      "reduction_triangles": "99.5%",
+      "original_file_size": 75943071,
+      "simplified_file_size": 577126,
+      "file_size_reduction": "99.2%"
+    }
+  },
+  "C12019": {
+    "original_file": "data/C12019.ply",
+    "simplified_file": "visualization/models/C12019_simplified.ply",
+    "stats": {
+      "original_vertices": 926606,
+      "original_triangles": 1851841,
+      "simplified_vertices": 9825,
+      "simplified_triangles": 20000,
+      "reduction_vertices": "98.9%",
+      "reduction_triangles": "98.9%",
+      "original_file_size": 81489593,
+      "simplified_file_size": 496006,
+      "file_size_reduction": "99.4%"
+    }
+  },
+  "C22020": {
+    "original_file": "data/C22020.ply",
+    "simplified_file": "visualization/models/C22020_simplified.ply",
+    "stats": {
+      "original_vertices": 328024,
+      "original_triangles": 655089,
+      "simplified_vertices": 10145,
+      "simplified_triangles": 19999,
+      "reduction_vertices": "96.9%",
+      "reduction_triangles": "96.9%",
+      "original_file_size": 28830032,
+      "simplified_file_size": 503674,
+      "file_size_reduction": "98.3%"
+    }
+  },
+  "C32019": {
+    "original_file": "data/C32019.ply",
+    "simplified_file": "visualization/models/C32019_simplified.ply",
+    "stats": {
+      "original_vertices": 2450133,
+      "original_triangles": 4900170,
+      "simplified_vertices": 9264,
+      "simplified_triangles": 20000,
+      "reduction_vertices": "99.6%",
+      "reduction_triangles": "99.6%",
+      "original_file_size": 215608420,
+      "simplified_file_size": 482542,
+      "file_size_reduction": "99.8%"
+    }
+  },
+  "C52020": {
+    "original_file": "data/C52020.ply",
+    "simplified_file": "visualization/models/C52020_simplified.ply",
+    "stats": {
+      "original_vertices": 287261,
+      "original_triangles": 573457,
+      "simplified_vertices": 10166,
+      "simplified_triangles": 20000,
+      "reduction_vertices": "96.5%",
+      "reduction_triangles": "96.5%",
+      "original_file_size": 14349556,
+      "simplified_file_size": 748232,
+      "file_size_reduction": "94.8%"
+    }
+  },
+  "C22019": {
+    "original_file": "data/C22019.ply",
+    "simplified_file": "visualization/models/C22019_simplified.ply",
+    "stats": {
+      "original_vertices": 3264021,
+      "original_triangles": 6525903,
+      "simplified_vertices": 9896,
+      "simplified_triangles": 20000,
+      "reduction_vertices": "99.7%",
+      "reduction_triangles": "99.7%",
+      "original_file_size": 287152930,
+      "simplified_file_size": 497710,
+      "file_size_reduction": "99.8%"
+    }
+  },
+  "Kza22_registered": {
+    "original_file": "data/Kza22_registered.ply",
+    "simplified_file": "visualization/models/Kza22_registered_simplified.ply",
+    "stats": {
+      "original_vertices": 3047247,
+      "original_triangles": 6081762,
+      "simplified_vertices": 15129,
+      "simplified_triangles": 20000,
+      "reduction_vertices": "99.5%",
+      "reduction_triangles": "99.7%",
+      "original_file_size": 124771970,
+      "simplified_file_size": 668750,
+      "file_size_reduction": "99.5%"
+    }
+  },
+  "C3_2022_registered": {
+    "original_file": "data/C3_2022_registered.ply",
+    "simplified_file": "visualization/models/C3_2022_registered_simplified.ply",
+    "stats": {
+      "original_vertices": 1994552,
+      "original_triangles": 3984764,
+      "simplified_vertices": 11019,
+      "simplified_triangles": 20000,
+      "reduction_vertices": "99.4%",
+      "reduction_triangles": "99.5%",
+      "original_file_size": 81720571,
+      "simplified_file_size": 557780,
+      "file_size_reduction": "99.3%"
+    }
+  },
+  "C52019": {
+    "original_file": "data/C52019.ply",
+    "simplified_file": "visualization/models/C52019_simplified.ply",
+    "stats": {
+      "original_vertices": 1592633,
+      "original_triangles": 3183953,
+      "simplified_vertices": 9875,
+      "simplified_triangles": 20000,
+      "reduction_vertices": "99.4%",
+      "reduction_triangles": "99.4%",
+      "original_file_size": 79614934,
+      "simplified_file_size": 734263,
+      "file_size_reduction": "99.1%"
+    }
+  },
+  "NR12019Reg": {
+    "original_file": "data/NR12019Reg.ply",
+    "simplified_file": "visualization/models/NR12019Reg_simplified.ply",
+    "stats": {
+      "original_vertices": 2639986,
+      "original_triangles": 5278376,
+      "simplified_vertices": 9178,
+      "simplified_triangles": 19999,
+      "reduction_vertices": "99.7%",
+      "reduction_triangles": "99.6%",
+      "original_file_size": 232258485,
+      "simplified_file_size": 480465,
+      "file_size_reduction": "99.8%"
+    }
+  },
+  "C2_2022_registered": {
+    "original_file": "data/C2_2022_registered.ply",
+    "simplified_file": "visualization/models/C2_2022_registered_simplified.ply",
+    "stats": {
+      "original_vertices": 1111136,
+      "original_triangles": 2219563,
+      "simplified_vertices": 10565,
+      "simplified_triangles": 20000,
+      "reduction_vertices": "99.0%",
+      "reduction_triangles": "99.1%",
+      "original_file_size": 45521719,
+      "simplified_file_size": 545522,
+      "file_size_reduction": "98.8%"
+    }
+  },
+  "Kza5m2019": {
+    "original_file": "data/Kza5m2019.ply",
+    "simplified_file": "visualization/models/Kza5m2019_simplified.ply",
+    "stats": {
+      "original_vertices": 3226354,
+      "original_triangles": 6450919,
+      "simplified_vertices": 9047,
+      "simplified_triangles": 19999,
+      "reduction_vertices": "99.7%",
+      "reduction_triangles": "99.7%",
+      "original_file_size": 283851537,
+      "simplified_file_size": 477321,
+      "file_size_reduction": "99.8%"
+    }
+  },
+  "C4_2022_registered": {
+    "original_file": "data/C4_2022_registered.ply",
+    "simplified_file": "visualization/models/C4_2022_registered_simplified.ply",
+    "stats": {
+      "original_vertices": 1669962,
+      "original_triangles": 3338453,
+      "simplified_vertices": 9726,
+      "simplified_triangles": 20000,
+      "reduction_vertices": "99.4%",
+      "reduction_triangles": "99.4%",
+      "original_file_size": 68449679,
+      "simplified_file_size": 522868,
+      "file_size_reduction": "99.2%"
+    }
+  },
+  "C12020": {
+    "original_file": "data/C12020.ply",
+    "simplified_file": "visualization/models/C12020_simplified.ply",
+    "stats": {
+      "original_vertices": 634660,
+      "original_triangles": 1267171,
+      "simplified_vertices": 10431,
+      "simplified_triangles": 20000,
+      "reduction_vertices": "98.4%",
+      "reduction_triangles": "98.4%",
+      "original_file_size": 55768781,
+      "simplified_file_size": 510551,
+      "file_size_reduction": "99.1%"
+    }
+  },
+  "C42019": {
+    "original_file": "data/C42019.ply",
+    "simplified_file": "visualization/models/C42019_simplified.ply",
+    "stats": {
+      "original_vertices": 1786723,
+      "original_triangles": 3572296,
+      "simplified_vertices": 9437,
+      "simplified_triangles": 20000,
+      "reduction_vertices": "99.5%",
+      "reduction_triangles": "99.4%",
+      "original_file_size": 157188288,
+      "simplified_file_size": 486694,
+      "file_size_reduction": "99.7%"
+    }
+  },
+  "C42020": {
+    "original_file": "data/C42020.ply",
+    "simplified_file": "visualization/models/C42020_simplified.ply",
+    "stats": {
+      "original_vertices": 508161,
+      "original_triangles": 1014169,
+      "simplified_vertices": 10206,
+      "simplified_triangles": 19999,
+      "reduction_vertices": "98.0%",
+      "reduction_triangles": "98.0%",
+      "original_file_size": 44636717,
+      "simplified_file_size": 505138,
+      "file_size_reduction": "98.9%"
+    }
+  },
+  "Kza5m2020": {
+    "original_file": "data/Kza5m2020.ply",
+    "simplified_file": "visualization/models/Kza5m2020_simplified.ply",
+    "stats": {
+      "original_vertices": 3576396,
+      "original_triangles": 7150071,
+      "simplified_vertices": 9713,
+      "simplified_triangles": 20000,
+      "reduction_vertices": "99.7%",
+      "reduction_triangles": "99.7%",
+      "original_file_size": 314619817,
+      "simplified_file_size": 493318,
+      "file_size_reduction": "99.8%"
+    }
+  },
+  "NR12020Reg": {
+    "original_file": "data/NR12020Reg.ply",
+    "simplified_file": "visualization/models/NR12020Reg_simplified.ply",
+    "stats": {
+      "original_vertices": 1953643,
+      "original_triangles": 3903363,
+      "simplified_vertices": 10568,
+      "simplified_triangles": 20000,
+      "reduction_vertices": "99.5%",
+      "reduction_triangles": "99.5%",
+      "original_file_size": 171771875,
+      "simplified_file_size": 513839,
+      "file_size_reduction": "99.7%"
+    }
+  },
+  "NR12022_registered": {
+    "original_file": "data/NR12022_registered.ply",
+    "simplified_file": "visualization/models/NR12022_registered_simplified.ply",
+    "stats": {
+      "original_vertices": 2694029,
+      "original_triangles": 5379871,
+      "simplified_vertices": 12522,
+      "simplified_triangles": 20000,
+      "reduction_vertices": "99.5%",
+      "reduction_triangles": "99.6%",
+      "original_file_size": 110349118,
+      "simplified_file_size": 598361,
+      "file_size_reduction": "99.5%"
+    }
+  },
+  "C5_2022": {
+    "original_file": "data/C5_2022.ply",
+    "simplified_file": "visualization/models/C5_2022_simplified.ply",
+    "stats": {
+      "original_vertices": 1189532,
+      "original_triangles": 2376204,
+      "simplified_vertices": 10735,
+      "simplified_triangles": 19999,
+      "reduction_vertices": "99.1%",
+      "reduction_triangles": "99.2%",
+      "original_file_size": 59439773,
+      "simplified_file_size": 775531,
+      "file_size_reduction": "98.7%"
+    }
+  },
+  "C32020": {
+    "original_file": "data/C32020.ply",
+    "simplified_file": "visualization/models/C32020_simplified.ply",
+    "stats": {
+      "original_vertices": 470829,
+      "original_triangles": 940313,
+      "simplified_vertices": 10069,
+      "simplified_triangles": 20000,
+      "reduction_vertices": "97.9%",
+      "reduction_triangles": "97.9%",
+      "original_file_size": 41382204,
+      "simplified_file_size": 501863,
+      "file_size_reduction": "98.8%"
+    }
+  }
+}
